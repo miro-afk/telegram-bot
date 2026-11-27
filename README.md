@@ -50,8 +50,8 @@
 ### 1. Клонирование репозитория
 
 ```bash
-git clone <url-вашего-репозитория>
-cd <папка-проекта>
+git clone <https://github.com/miro-afk/telegram-bot.git>
+cd <telegram-bot>
 ```
 
 ### 2. Создание виртуального окружения
